@@ -30,7 +30,7 @@
             Theme.Record = ThemeStyle;
             Theme.Caption = ThemeStyle;
             ExcelProperties.Theme = Theme;
-            await this.DefaultGrid.ExcelExport(ExcelProperties);
+            await this.DefaultGrid.ExportToExcelAsync(ExcelProperties);
         }
     }
 
